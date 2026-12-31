@@ -5,29 +5,21 @@
 ## 📌 About Me
 - 💡 <em><em>✏️I'm an AI & Data Science enthusiast passionate about technology, coding, learning new skills, and solving real-world problems.</em></em>
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Stats
 <p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=nistaneyash9-glitch"><img src="https://www.gitskins.com/api/section/stats?username=nistaneyash9-glitch&theme=github-dark&mode=dark" alt="nistaneyash9-glitch's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=nistaneyash9-glitch&theme=nightowl&hide_border=true&cache_seconds=86400" alt="nistaneyash9-glitch's GitHub Streak"  />
+  <img src="https://streak-stats.demolab.com/?user=nistaneyash9-glitch&background=171717&border=D4D4D8&stroke=D4D4D8&ring=D4D4D8&fire=D4D4D8&currStreakNum=D4D4D8&sideNums=D4D4D8&currStreakLabel=D4D4D8&sideLabels=D4D4D8&dates=D4D4D8&hide_border=false&cache_seconds=86400" alt="GitHub Streak" />
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=nistaneyash9-glitch&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=nistaneyash9-glitch&theme=github-dark&mode=dark" alt="Yash Nistane's GitHub Trophies" />
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nistaneyash9-glitch&theme=github-dark&mode=dark" alt="GitHub Contribution Activity" />
 </p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nistaneyash9-glitch&theme=github-dark&mode=dark" alt="nistaneyash9-glitch's Activity Graph" />
-</p>
-
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
 <p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
 > ## Frontend
-<p align="center"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48"  /></p>
 
 > ## Backend
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;"  /></p>
